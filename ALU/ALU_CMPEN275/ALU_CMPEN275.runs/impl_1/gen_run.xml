@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1796143674">
+  <File Type="ROUTE-BUS-SKEW" Name="SuperFancyALU_WithDisplay_bus_skew_routed.rpt"/>
+  <File Type="PA-DCP" Name="SuperFancyALU_WithDisplay.dcp"/>
+  <File Type="ROUTE-PWR" Name="SuperFancyALU_WithDisplay_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="SuperFancyALU_WithDisplay.tcl"/>
+  <File Type="ROUTE-PWR-SUM" Name="SuperFancyALU_WithDisplay_power_summary_routed.pb"/>
+  <File Type="OPT-RQA-PB" Name="SuperFancyALU_WithDisplay_rqa_opted.pb"/>
+  <File Type="REPORTS-TCL" Name="SuperFancyALU_WithDisplay_reports.tcl"/>
+  <File Type="INIT-TIMING" Name="SuperFancyALU_WithDisplay_timing_summary_init.rpt"/>
+  <File Type="OPT-DCP" Name="SuperFancyALU_WithDisplay_opt.dcp"/>
+  <File Type="OPT-DRC" Name="SuperFancyALU_WithDisplay_drc_opted.rpt"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="SuperFancyALU_WithDisplay_methodology_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="SuperFancyALU_WithDisplay.hwdef"/>
+  <File Type="OPT-TIMING" Name="SuperFancyALU_WithDisplay_timing_summary_opted.rpt"/>
+  <File Type="PWROPT-DCP" Name="SuperFancyALU_WithDisplay_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="SuperFancyALU_WithDisplay_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="SuperFancyALU_WithDisplay_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="SuperFancyALU_WithDisplay_placed.dcp"/>
+  <File Type="PLACE-IO" Name="SuperFancyALU_WithDisplay_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="SuperFancyALU_WithDisplay_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="SuperFancyALU_WithDisplay_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="SuperFancyALU_WithDisplay_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="SuperFancyALU_WithDisplay_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="SuperFancyALU_WithDisplay_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="SuperFancyALU_WithDisplay_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BIN" Name="SuperFancyALU_WithDisplay.bin"/>
+  <File Type="PLACE-TIMING" Name="SuperFancyALU_WithDisplay_timing_summary_placed.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="SuperFancyALU_WithDisplay_power_routed.rpx"/>
+  <File Type="PLACE-RQA-PB" Name="SuperFancyALU_WithDisplay_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="SuperFancyALU_WithDisplay_postplace_pwropt.dcp"/>
+  <File Type="BITSTR-MSK" Name="SuperFancyALU_WithDisplay.msk"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="SuperFancyALU_WithDisplay_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="SuperFancyALU_WithDisplay_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="SuperFancyALU_WithDisplay_drc_physopted.rpt"/>
+  <File Type="BITSTR-RBT" Name="SuperFancyALU_WithDisplay.rbt"/>
+  <File Type="PHYSOPT-TIMING" Name="SuperFancyALU_WithDisplay_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="SuperFancyALU_WithDisplay_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="SuperFancyALU_WithDisplay_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="SuperFancyALU_WithDisplay_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="SuperFancyALU_WithDisplay_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="SuperFancyALU_WithDisplay_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="SuperFancyALU_WithDisplay_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="SuperFancyALU_WithDisplay_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="SuperFancyALU_WithDisplay_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="SuperFancyALU_WithDisplay_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-RQS-PB" Name="SuperFancyALU_WithDisplay_rqs_routed.pb"/>
+  <File Type="ROUTE-STATUS" Name="SuperFancyALU_WithDisplay_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="SuperFancyALU_WithDisplay_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="SuperFancyALU_WithDisplay_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="SuperFancyALU_WithDisplay_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="SuperFancyALU_WithDisplay_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="SuperFancyALU_WithDisplay_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="SuperFancyALU_WithDisplay_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="SuperFancyALU_WithDisplay_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="SuperFancyALU_WithDisplay_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="SuperFancyALU_WithDisplay_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="SuperFancyALU_WithDisplay_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="SuperFancyALU_WithDisplay_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="SuperFancyALU_WithDisplay_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="SuperFancyALU_WithDisplay_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="SuperFancyALU_WithDisplay_bus_skew_postroute_physopted.rpt"/>
+  <File Type="BG-BIT" Name="SuperFancyALU_WithDisplay.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="SuperFancyALU_WithDisplay_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="SuperFancyALU_WithDisplay_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-NKY" Name="SuperFancyALU_WithDisplay.nky"/>
+  <File Type="BITSTR-BMM" Name="SuperFancyALU_WithDisplay_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="SuperFancyALU_WithDisplay.mmi"/>
+  <File Type="PDI-FILE" Name="SuperFancyALU_WithDisplay.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="SuperFancyALU_WithDisplay_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="SuperFancyALU_WithDisplay_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="SuperFancyALU_WithDisplay.rcfi"/>
+  <File Type="CFI_FILE" Name="SuperFancyALU_WithDisplay.cfi"/>
+  <File Type="RNPI_FILE" Name="SuperFancyALU_WithDisplay.rnpi"/>
+  <File Type="NPI_FILE" Name="SuperFancyALU_WithDisplay.npi"/>
+  <File Type="RBD_FILE" Name="SuperFancyALU_WithDisplay.rbd"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="SuperFancyALU_WithDisplay.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="SuperFancyALU_WithDisplay.sysdef"/>
+  <File Type="BG-BGN" Name="SuperFancyALU_WithDisplay.bgn"/>
+  <File Type="BG-DRC" Name="SuperFancyALU_WithDisplay.drc"/>
+  <File Type="RDI-RDI" Name="SuperFancyALU_WithDisplay.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="SuperFancyALU_WithDisplay_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="SuperFancyALU_WithDisplay_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PPRDIR/../AND_Operation4bit.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../CarryAdder_4bit.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../Compare_2bits.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../Compare_4bits.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../DataFlowController.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../FullAdder_1bit.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../IsEven.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../IsOdd.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../IsPrime.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../NEW_segment-7_decoder.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../OR_Operation4bit.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../Segment7_Decoder.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../Special_deMUX.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../XOR_Operation4bit.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../SuperFancyALU_WithDisplay.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="SuperFancyALU_WithDisplay"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../Basys3_Master-6e9f9780-1b55-49d0-ac01-d4bf38c25388.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2023"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>
